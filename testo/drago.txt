@@ -1,0 +1,18 @@
+# Storia della danza del drago (rotolo SANGARTX.SPR, 5 strisce)
+# せがた三四郎は、山に篭り、独特の舞を舞っていた。
+# 彼の周囲にたち昇るエネルギーは、またたく間に形を取り始めるとせがたと全く同じ姿に変化していった。
+# せがたは、自分の分身を生み出す術、「ドラゴンフォース」を操れるのだ。
+# そして、彼は無数とも思える分身をドラゴンに乗せて、宙を乱舞させると、その数を数え始めた。
+# これは動体視力を鍛える訓練だったのだ。
+# 画面に現れるせがたを数えて、その数を入力シロ!!
+Segata Sanshiro, ritirato sui monti, eseguiva una danza tutta sua.
+
+L'energia che si levava intorno a lui in un attimo prese forma, fino a diventare identica a Segata.
+
+Segata padroneggia l'arte di creare copie di sé stesso: la «Dragon Force».
+
+Poi fece volteggiare nel cielo innumerevoli copie in groppa a dei draghi, e cominciò a contarle.
+
+Era un allenamento per i riflessi della vista.
+
+Conta i Segata che compaiono sullo schermo e inserisci il numero!!

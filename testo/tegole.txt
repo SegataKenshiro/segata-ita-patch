@@ -1,0 +1,30 @@
+# Storia della spada e delle tegole (rotolo SANGAKTX.SPR, 6 strisce)
+# ある日、せがた三四郎は真剣白刃取りの稽古のため、とある高名な剣士と対峙していた。
+# 「よし、来い!!」
+# せがたのかけ声と共に刃が振り下ろされ、真剣白刃取りが見事に決まった。
+# ……はずだった。
+# 「い……痛い……」
+# 完全にタイミングを外したせがた三四郎は、刀が刺さったままで、考えた。
+# 「刀に負けないよう、頭を鍛えるんだ!!」
+# せがた三四郎のひらめきは常人の理解を遥かに超越しているのだ。
+# そして、超人的な自然治癒力で傷を治すと、新たな特訓を開始したのだった。
+# タイミング良くボタンを押し、3回の試技で瓦を40枚破壊シロ!!
+Un giorno Segata Sanshiro, per allenarsi a fermare a mani nude la lama di una spada, si trovò di fronte a un celebre spadaccino.
+
+>«Forza, vieni!!»
+
+Al grido di Segata la lama calò, e la presa a mani nude riuscì alla perfezione.
+
+...O almeno, così doveva andare.
+
+>«A... ahi...»
+
+Sbagliato del tutto il tempo, Segata Sanshiro rifletté, con la spada ancora piantata in testa.
+
+«Devo allenare la testa, così non perderà contro le spade!!»
+
+Le intuizioni di Segata Sanshiro vanno ben oltre quello che l'uomo comune può capire.
+
+E così, guarite le ferite col suo potere di guarigione sovrumano, cominciò un nuovo allenamento speciale.
+
+Premi il tasto al momento giusto e spacca 40 tegole in 3 tentativi!!

@@ -1,0 +1,23 @@
+# Storia del lago ghiacciato (rotolo SANGAITX.SPR)
+# Una riga vuota = stacco fra i paragrafi. ">" in testa = riga centrata.
+# Giapponese originale, per riferimento:
+# せがた三四郎は、極寒の地でも闘える強靭な肉体と精神力を鍛えるため、凍結した湖面に立っていた。
+# しかし、せがたの屈強な肉体を以てしても凍結の危機から逃れることは出来なかった。
+# 「足を交互につければ凍り付くことはないだろう。」
+# せがたは常人の数倍のパワーで、氷の上を駆け始めた。
+# そして、彼は次第に速度を増し、その速度は世界記録に迫ったのだ!!
+# 走れ!せがた三四郎!!
+# 時速99.9キロを突破シロ!!
+Segata Sanshiro, per forgiare un corpo e uno spirito capaci di combattere anche nel gelo più estremo, se ne stava ritto sulla superficie di un lago ghiacciato.
+
+Ma nemmeno il fisico possente di Segata poteva sfuggire al pericolo di restare congelato.
+
+«Se poggio i piedi uno alla volta, non resterò mai attaccato al ghiaccio.»
+
+Segata cominciò a correre sul ghiaccio con una forza molte volte superiore a quella di un uomo comune.
+
+E pian piano aumentò la velocità, fino a sfiorare il record del mondo!!
+
+>Corri, Segata Sanshiro!!
+
+>Supera i 99,9 all'ora!!

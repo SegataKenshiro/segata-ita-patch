@@ -1,0 +1,24 @@
+# Storia dello squalo (rotolo SANGACTX.SPR, 6 strisce)
+# せがたは、地上最強の格闘家を目指すべく、鮫と対決しようと海に飛び込んだ。
+# しかし、水中では息が続かず勝負にならないことを思い知らされてしまった。
+# そこで、彼は水族館の協力を得て、水中訓練をすることにした。
+# 水槽に海水を注入し、耐えるせがただったが海水に紛れて流れ込んできた不思議な生物に困惑してしまった。
+# 「すまんが修行に集中させてくれんか…」
+# しかし、目の前を浮遊するクリオネに、彼の気持ちが伝わることはなかった。
+# 耐えろ!せがた三四郎!!
+# 出現する海中生物を、タテ、ヨコ、ナナメに3つ並べて消し、一気に15個を消去シロ!!
+Segata, deciso a diventare il lottatore più forte della terra, si tuffò in mare per sfidare uno squalo.
+
+Ma dovette ammettere che sott'acqua il fiato non gli bastava: così non c'era partita.
+
+Allora, con l'aiuto di un acquario, decise di allenarsi sott'acqua.
+
+Segata resisteva nella vasca piena d'acqua di mare, ma rimase sconcertato da strane creature entrate insieme all'acqua.
+
+«Scusate, ma mi lascereste concentrare sull'allenamento...»
+
+Ma gli angeli di mare che gli fluttuavano davanti agli occhi non capirono affatto.
+
+>Resisti, Segata Sanshiro!!
+
+Allinea tre creature marine in verticale, in orizzontale o in diagonale per farle sparire, e cancellane 15 in un colpo solo!!
